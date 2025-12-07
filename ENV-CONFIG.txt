@@ -1,0 +1,42 @@
+# 🔐 ملف البيئة - KAZAMEZA
+# انسخ هذا الملف إلى .env وعدّل القيم
+
+# ============================================
+# قاعدة البيانات - Supabase
+# ============================================
+# ⚠️ مهم: استبدل [YOUR-PASSWORD] بكلمة مرور Supabase الخاصة بك
+DATABASE_URL="postgresql://postgres.ljzdpwoznjjfznjxurcl:[YOUR-PASSWORD]@aws-0-eu-central-1.pooler.supabase.com:6543/postgres"
+
+# ============================================
+# NextAuth - المصادقة
+# ============================================
+# ولّد مفتاح عشوائي بالأمر: node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
+NEXTAUTH_SECRET="your-random-32-character-secret-key-here"
+
+# للتطوير المحلي
+NEXTAUTH_URL="http://localhost:3000"
+
+# للإنتاج (غيّر عند النشر على Vercel)
+# NEXTAUTH_URL="https://your-app.vercel.app"
+
+# ============================================
+# Cloudinary - رفع الصور (اختياري)
+# ============================================
+# سجل حساب مجاني على: https://cloudinary.com
+CLOUDINARY_CLOUD_NAME="your-cloud-name"
+CLOUDINARY_API_KEY="your-api-key"
+CLOUDINARY_API_SECRET="your-api-secret"
+
+# ============================================
+# Supabase API (للمستقبل - اختياري)
+# ============================================
+# هذه المفاتيح جاهزة لمشروعك، لكن لا تحتاجها الآن
+NEXT_PUBLIC_SUPABASE_URL="https://ljzdpwoznjjfznjxurcl.supabase.co"
+NEXT_PUBLIC_SUPABASE_ANON_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxqemRwd296bmpqZnpuanh1cmNsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjUxMDU5OTksImV4cCI6MjA4MDY4MTk5OX0.gt5aUSSEWhBzkLObsmp6U5uNAz7defOGh4TrhxuUw6c"
+
+# ============================================
+# ملاحظات
+# ============================================
+# 1. لا ترفع هذا الملف على GitHub (موجود في .gitignore)
+# 2. كلمة مرور Supabase موجودة في بريدك الإلكتروني
+# 3. أو يمكنك إعادة تعيينها من: https://supabase.com/dashboard/project/ljzdpwoznjjfznjxurcl/settings/database
